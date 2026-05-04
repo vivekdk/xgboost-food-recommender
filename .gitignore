@@ -1,0 +1,40 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter runtime artifacts
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Generated recommender artifacts
+data/generated/
+models/
+
+# Local app/runtime files
+.streamlit/secrets.toml
+.streamlit/config.toml
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Unrelated local datasets
+flipkart/
+swiggy/
